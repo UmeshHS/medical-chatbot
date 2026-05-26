@@ -1,0 +1,15 @@
+flask
+langchain
+langchain-community
+langchain-openai
+langchain-pinecone
+langchain-huggingface
+pinecone
+sentence-transformers
+pypdf
+python-dotenv
+openai
+tiktoken
+torch
+torchvision
+torchaudio
